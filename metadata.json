@@ -1,0 +1,6 @@
+
+{
+  "name": "Recrutare Platform",
+  "description": "A high-performance recruitment management ecosystem with automated financial blocking and role-based commission tracking.",
+  "requestFramePermissions": ["camera"]
+}
